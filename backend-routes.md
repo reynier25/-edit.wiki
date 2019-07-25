@@ -24,7 +24,7 @@
 
 ### answers
 * POST /api/questions/:question_id/answers - creates answer
-* PATCH /api/questions/question_id:id - edit answer
+* PATCH /api/questions/question_id/id - edit answer
 * DELETE /api/questions/question_:id - remove answer
 
 ### tags
