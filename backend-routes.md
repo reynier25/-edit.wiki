@@ -23,9 +23,9 @@
 * DELETE /api/questions/:id - remove question
 
 ### answers
-* POST /api/questionId/answers - creates answer
-* PATCH /api/questions/:id - edit answer
-* DELETE /api/questions/:id - remove answer
+* POST /api/questions/:question_id/answers - creates answer
+* PATCH /api/questions/question_id:id - edit answer
+* DELETE /api/questions/question_:id - remove answer
 
 ### tags
 * GET /api/tags - returns all tags
