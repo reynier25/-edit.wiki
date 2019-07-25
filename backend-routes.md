@@ -23,7 +23,7 @@
 * DELETE /api/questions/:id - remove question
 
 ### answers
-* POST /api/questionId/answers - returns creates answer
+* POST /api/questionId/answers - creates answer
 * PATCH /api/questions/:id - edit answer
 * DELETE /api/questions/:id - remove answer
 
