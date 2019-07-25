@@ -1,5 +1,3 @@
-# MVP List
-
 YoricksStacks, a Stack Overflow clone, is a question and answer site that allows anyone signed up and logged in to post questions and answers on a variety of programming topics marked under relevant subject tags.
 
 ### 1. Hosting on Heroku
