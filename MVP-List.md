@@ -5,7 +5,7 @@ YoricksStacks, a Stack Overflow clone, is a question and answer site that allows
 ### 2. New account creation, login, and guest/demo login
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
-* Users can't use certain features without logging in (creating chirps & likes)
+* Users can't use certain features without logging in (creating questions & answers, voting)
 
 ### 3. Questions
 * Logged in users can ask questions
